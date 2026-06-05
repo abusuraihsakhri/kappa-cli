@@ -1,0 +1,16 @@
+Rater_1,Rater_2,Rater_3
+benign,benign,benign
+malignant,malignant,malignant
+benign,benign,malignant
+malignant,malignant,benign
+benign,benign,benign
+benign,malignant,benign
+malignant,malignant,malignant
+benign,benign,benign
+malignant,malignant,malignant
+benign,benign,benign
+malignant,benign,malignant
+benign,benign,benign
+malignant,malignant,malignant
+benign,benign,benign
+malignant,malignant,malignant
